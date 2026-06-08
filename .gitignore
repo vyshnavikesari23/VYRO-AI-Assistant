@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.db
+dist/
+build/
+_internal/
+venv/
+.env
+*.exe
+*.zip
+.idea/
+.vscode/
